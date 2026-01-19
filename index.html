@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cooking Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+
+    <div class="header">
+      <h1>Cooking Website</h1>
+      <p>Leckere Rezepte für dich!</p>
+    </div>
+
+    <div class="content">
+      <h2>Rezeptübersicht</h2>
+      <blockquote>"Kochen ist Liebe, die man schmecken kann."</blockquote>
+
+      <div class="rezept">
+        <h3>Spaghetti Carbonara</h3>
+        <p>Autor: Swissmilk</p>
+        <p class="bewertung">★★★★☆(4/5)</p>
+        <a
+          href="https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM200904_53/spaghetti-carbonara-mit-rahm/"
+          target="_blank"
+          >Zum Rezept</a
+        >
+      </div>
+
+      <div class="rezept">
+        <h3>Pizza Margherita</h3>
+        <p>Autor: Gustini</p>
+        <p class="bewertung">★★★★★ (5/5)</p>
+        <a
+          href="https://www.gustini.ch/blog/rezept-italien/pizza-margherita-rezept/"
+          >Zum Rezept</a
+        >
+      </div>
+
+      <div class="rezept">
+        <h3>Schokoladenkuchen</h3>
+        <p>Autor: Einfach backen</p>
+        <p class="bewertung">★★★★★(5/5)</p>
+        <a
+          href="https://www.einfachbacken.de/rezepte/einfacher-schokokuchen-luftig-locker-und-gelingsicher"
+          >Zum Rezept</a
+        >
+      </div>
+    </div>
+
+<meta charset="utf-8">
+<style>
+ 
+  #cookie-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f8c8d8; /* sanftes rosa */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+  }
+
+
+  #cookie-box {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background: #fff;
+    color: #000;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: none;
+    width: 240px;
+    font-size: 14px;
+  }
+
+  #cookie-box div {
+    margin-bottom: 8px;
+  }
+
+  #cookie-box button {
+    margin-top: 8px;
+    width: 100%;
+    padding: 6px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+  }
+
+  #accept {
+    background: #4caf50;
+    color: white;
+  }
+
+  #reject {
+    background: #f44336;
+    color: white;
+  }
+
+</style>
+</head>
+<body>
+
+<button id="cookie-btn">🍪</button>
+
+<div id="cookie-box">
+  <div><strong>Cookie Einstellungen</strong></div>
+  <div>Notwendig: Grundfunktionen der Seite.</div>
+  <div>Analytics: Hilft uns zu verstehen, wie die Seite genutzt wird.</div>
+  <div>Marketing: Personalisierte Inhalte und Werbung.</div>
+  <button id="accept">Alle akzeptieren</button>
+  <button id="reject">Ablehnen</button>
+</div>
+
+
+<script>
+  const btn = document.getElementById("cookie-btn");
+  const box = document.getElementById("cookie-box");
+
+  btn.onclick = () => {
+    box.style.display = box.style.display === "block" ? "none" : "block";
+  };
+
+  document.getElementById("accept").onclick = () => {
+    alert("Alle Cookies wurden akzeptiert");
+    box.style.display = "none";
+  };
+
+  document.getElementById("reject").onclick = () => {
+    alert("Nur Notwendige Cookies aktiviert");
+    box.style.display = "none";
+  };
+</script>
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+
+    <footer>
+      <p>© 2025 Fabiana De Cola</p>
+    </footer>
+  </body>
+</html>

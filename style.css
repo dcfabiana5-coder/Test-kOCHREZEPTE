@@ -1,0 +1,91 @@
+/* Allgemeines Design */
+body {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f8;
+  color: #333;
+}
+
+/* Menü */
+nav {
+  background-color: #ffb6c1;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #ffe4e1;
+}
+
+/* Header */
+.header {
+  height: 250px;
+  background-image: url("images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.header h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.header p {
+  font-size: 20px;
+}
+
+/* Inhalt */
+.content {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #ff69b4;
+  border-bottom: 2px solid #ffb6c1;
+  padding-bottom: 5px;
+}
+
+.rezept {
+  background: white;
+  border: 2px solid #ffb6c1;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.rezept h3 {
+  margin-top: 0;
+  color: #d147a3;
+}
+
+.bewertung {
+  color: #ffb6c1;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #ffb6c1;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
