@@ -26,6 +26,8 @@
         <h3>Spaghetti Carbonara</h3>
         <p>Autor: Swissmilk</p>
         <p class="bewertung">★★★★☆(4/5)</p>
+        <p class="status" id="status-1">Nicht gekauft</p>
+        <button onclick="toggleStatus('status-1')">Kaufen</button>
         <a
           href="https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM200904_53/spaghetti-carbonara-mit-rahm/"
           target="_blank"
@@ -37,6 +39,8 @@
         <h3>Pizza Margherita</h3>
         <p>Autor: Gustini</p>
         <p class="bewertung">★★★★★ (5/5)</p>
+        <p class="status" id="status-2">Nicht gekauft</p>
+        <button onclick="toggleStatus('status-2')">Kaufen</button>
         <a
           href="https://www.gustini.ch/blog/rezept-italien/pizza-margherita-rezept/"
           >Zum Rezept</a
@@ -47,6 +51,8 @@
         <h3>Schokoladenkuchen</h3>
         <p>Autor: Einfach backen</p>
         <p class="bewertung">★★★★★(5/5)</p>
+        <p class="status" id="status-3">Nicht gekauft</p>
+        <button onclick="toggleStatus('status-3')">Kaufen</button>
         <a
           href="https://www.einfachbacken.de/rezepte/einfacher-schokokuchen-luftig-locker-und-gelingsicher"
           >Zum Rezept</a
@@ -64,7 +70,7 @@
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    background: #f8c8d8; /* sanftes rosa */
+    background: #f8c8d8; 
     color: white;
     border: none;
     cursor: pointer;
@@ -144,6 +150,8 @@
     box.style.display = "none";
   };
 </script>
+
+<script src="componets.js"></script>
 
 </body>
 </html>

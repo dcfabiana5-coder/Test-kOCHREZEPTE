@@ -82,6 +82,29 @@ h2 {
   font-weight: bold;
 }
 
+.status {
+  font-weight: bold;
+  color: #ff4500;
+}
+
+.status.gekauft {
+  color: #32cd32;
+}
+
+.rezept button {
+  background-color: #ffb6c1;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.rezept button:hover {
+  background-color: #ff69b4;
+}
+
 footer {
   background-color: #ffb6c1;
   color: white;
